@@ -1,6 +1,6 @@
 | Features                       | Javascript     | Python              | R            |
 | :-------------                 | :------------- | :-----------        | :----------  |
-|get information about a function|  Cell Contents | help(functionName)  | And Again    |
+|get information about a function|  Cell Contents | help(functionName)  | 'help()'     |
 
 
 ### 1. KISS
