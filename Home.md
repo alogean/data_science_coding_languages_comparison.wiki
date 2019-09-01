@@ -1,7 +1,7 @@
-| Javascript     | Python       | R            |
-| :------------- | :----------- | :----------  |
-|  Cell Contents | More Stuff   | And Again    |
-| You Can Also   | Put Pipes In | Like this \| |
+| Features                       | Javascript     | Python              | R            |
+| :-------------                 | :------------- | :-----------        | :----------  |
+|get information about a function|  Cell Contents | help(functionName)  | And Again    |
+
 
 ### 1. KISS
 The “keep it simple, stupid” principle applies to pretty much all of life, but it’s especially necessary in medium-to-large programming projects.
